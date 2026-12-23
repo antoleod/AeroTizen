@@ -1,5 +1,21 @@
 # Changelog
 
+## [3.9.0](https://github.com/helalaou/AeroTizen/compare/launcher-v3.8.0...launcher-v3.9.0) (2026-12-23)
+
+
+### Features
+
+* **launcher:** add Hebrew and tidy right-to-left text ([#488](https://github.com/helalaou/AeroTizen/issues/488)) ([22beb6c](https://github.com/helalaou/AeroTizen/commit/22beb6c51805c10b05cf205fe16556b38d6acf5b))
+* **launcher:** add Indonesian translation ([#501](https://github.com/helalaou/AeroTizen/issues/501)) ([4df5534](https://github.com/helalaou/AeroTizen/commit/4df55344665c7330c5639b703ed2018b98b6f2d5)), closes [#496](https://github.com/helalaou/AeroTizen/issues/496)
+
+
+### Bug Fixes
+
+* **launcher:** audit all wallpapers for right-to-left languages ([#498](https://github.com/helalaou/AeroTizen/issues/498)) ([5ee8e44](https://github.com/helalaou/AeroTizen/commit/5ee8e44bcbd871871233716ad08b41870f72a6de))
+* **launcher:** let the service open its storage on Tizen 5.5 ([#484](https://github.com/helalaou/AeroTizen/issues/484)) ([0ced292](https://github.com/helalaou/AeroTizen/commit/0ced2929a8b50677fc48fb2ba416dab3535fe430))
+* **launcher:** support sideloaded native apps such as AIOStreams ([#487](https://github.com/helalaou/AeroTizen/issues/487)) ([18eaed4](https://github.com/helalaou/AeroTizen/commit/18eaed44227268f0b57eccf6e906b82ef9beecd8))
+* **launcher:** tidy weather spacing and Bluetooth in right-to-left languages ([#499](https://github.com/helalaou/AeroTizen/issues/499)) ([a2871bd](https://github.com/helalaou/AeroTizen/commit/a2871bd3f83cf67a1c40a339c4b78842de312714))
+
 ## [3.8.0](https://github.com/helalaou/AeroTizen/compare/launcher-v3.7.0...launcher-v3.8.0) (2026-12-23)
 
 
